@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms in html</title>
+</head>
+<body>
+    <h1>Forms in html</h1>
+    <forms action="/sumit.php">
+    <div>
+        <label for="name">name</label>
+        <input id="name"type="text" placeholder="enter name" required>
+    </div>
+    <div>
+        <lable for="ph">phone number</lable>
+        <input id="phone" type="tel"placeholder="enter phone"   required>
+    </div>
+    <div>
+        <lable for="enrollment no">ENROLLMENT NO:</lable>
+        <input id="enrollment" type="enroll"placeholder="enter your enrollment" required>
+    </div>
+    <div>
+        <!-- dropdown (select input) for gender -->
+         <lable for="gender">gender</lable>
+         <select id="gender" required>
+            <option value ="" disable selected>select gender</option>
+                <option value="male">Male</option>
+                <option value="female">female</option>
+                <option value="other">other</option>
+            </select>
+    </div>
+    <!-- Radio buttons for Subscription Plan -->
+    <div>
+<p>Subscription Plan</p>
+<input id="basic" type="radio" name="Subscription" value="basic">
+<lable for="Basic">Basic</lable>
+<input id="perium" type="radio" name="Subscription" value="basic">
+<lable for="premium">premium</lable>
+<input id="vip" type="radio" name="Subscription" value="basic">
+<lable for="vip">vip</lable>
+
+    </div>
+    <div>
+        <input id="terms" type="checkbox" required>
+        <lable for="terms">xyz</lable>
+    </div>
+    <div>
+        <label for="comment">Comment</label>
+        <textarea id="comment" placeholder="enter your comments" rows="4"></textarea>
+    </div>
+    <div>
+        <button type="submit">Submit</button>
+    </div>
+    </form>
+</body>
+</html>
